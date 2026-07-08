@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sai Dhanush AR — Front-End Developer</title>
+<meta name="description" content="Portfolio of Sai Dhanush AR, a front-end developer specializing in React.js, building responsive and user-friendly web applications.">
+<meta name="author" content="Sai Dhanush AR">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loader">
+  <div class="loader-mark">SAI&nbsp;DHANUSH&nbsp;AR</div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<!-- Ambient animated background -->
+<div class="bg-canvas"></div>
+<canvas id="particles"></canvas>
+
+<!-- Scroll progress -->
+<div id="scroll-progress"></div>
+
+<!-- Custom cursor -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- ============ HEADER / NAV ============ -->
+<header id="site-header">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">SD<span>.</span>AR</a>
+
+    <nav id="nav-links" class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+      <a href="assets/resume.pdf" download class="nav-cta js-resume-download">Resume</a>
+    </nav>
+
+    <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+
+      <div class="hero-copy">
+        <div class="hero-eyebrow"><span class="dot-live"></span> AVAILABLE FOR OPPORTUNITIES</div>
+        <h1 class="hero-name">Hi, I'm <span class="grad">Sai Dhanush AR</span></h1>
+        <div class="hero-role">&gt; <span id="typed-text"></span><span class="cursor-blink">&nbsp;</span></div>
+        <p class="hero-desc">
+          A front-end developer who builds responsive, user-friendly web applications with
+          React.js. I enjoy turning REST API data and clean component architecture into
+          interfaces people actually enjoy using.
+        </p>
+
+        <div class="hero-actions">
+          <a href="assets/resume.pdf" download class="btn btn-primary js-resume-download">
+            Download Resume
+          </a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+
+        <div class="hero-socials">
+          <a class="social-btn" href="https://linkedin.com/in/sai-dhanush-ar-038656342" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a class="social-btn" href="mailto:saidhanush2241@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>
+          </a>
+          <a class="social-btn" href="tel:+916362569390" aria-label="Phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <div class="inner">
+            <img src="images/profile.png" alt="Portrait of Sai Dhanush AR">
+          </div>
+        </div>
+        <div class="badge-float glass badge-1">
+          <span class="badge-dot"></span> React.js
+        </div>
+        <div class="badge-float glass badge-2">
+          <span class="badge-dot"></span> Bengaluru, IN
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-scroll">
+      <span>SCROLL</span>
+      <div class="scroll-mouse"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">About Me</div>
+        <h2 class="section-title">Getting to know <em>me</em></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass about-card reveal-left">
+          <img src="images/profile.png" alt="Sai Dhanush AR" style="width:100%;border-radius:16px;margin-bottom:22px;object-fit:cover;max-height:280px;">
+          <div class="info-list">
+            <div class="info-item"><span class="label">Date of Birth</span><span class="value">08 Feb 2000</span></div>
+            <div class="info-item"><span class="label">Gender</span><span class="value">Male</span></div>
+            <div class="info-item"><span class="label">Nationality</span><span class="value">Indian</span></div>
+            <div class="info-item"><span class="label">Location</span><span class="value">Bengaluru</span></div>
+          </div>
+        </div>
+
+        <div class="reveal-right">
+          <div class="glass about-card">
+            <p>
+              I'm a front-end developer focused on React.js, React Router, REST APIs and
+              LocalStorage-driven state. My work has centered on building responsive,
+              component-based web applications — from demo projects built to learn real-time
+              development workflows, to a full HR &amp; candidate management portal covering
+              registration, dashboards and CRUD operations.
+            </p>
+            <p>
+              I care about writing maintainable, scalable front-end code and following modern
+              React development practices, and I'm currently looking for opportunities to grow
+              as a professional front-end engineer.
+            </p>
+
+            <div class="interest-tags">
+              <span>🧳 Travelling</span>
+              <span>🏸 Shuttle Badminton</span>
+              <span>🏏 Cricket</span>
+              <span>🎧 Listening to Music</span>
+            </div>
+          </div>
+
+          <div class="stats-row">
+            <div class="glass stat-box">
+              <div class="stat-num" data-count="2">0</div>
+              <div class="stat-label">PROJECTS BUILT</div>
+            </div>
+            <div class="glass stat-box">
+              <div class="stat-num" data-count="9">0</div>
+              <div class="stat-label">SKILLS</div>
+            </div>
+            <div class="glass stat-box">
+              <div class="stat-num" data-count="1">0</div>
+              <div class="stat-label">CERTIFICATION</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head center reveal">
+        <div class="eyebrow">Skills</div>
+        <h2 class="section-title">What I <em>work with</em></h2>
+        <p class="section-sub">Technologies and tools from my hands-on project work.</p>
+      </div>
+
+      <div class="skills-tabs reveal">
+        <button class="tab-btn active" data-tab="frontend">Frontend</button>
+        <button class="tab-btn" data-tab="frameworks">Frameworks &amp; Libraries</button>
+        <button class="tab-btn" data-tab="backend">Backend &amp; Integration</button>
+      </div>
+
+      <div class="skills-panel active" id="panel-frontend">
+        <div class="glass skill-card" data-pct="90">
+          <div class="skill-top">
+            <div class="skill-name"><span class="skill-icon">H</span> HTML</div>
+            <div class="skill-pct">90%</div>
+          </div>
+          <div class="skill-bar"><span></span></div>
+        </div>
+        <div class="glass skill-card" data-pct="85">
+          <div class="skill-top">
+            <div class="skill-name"><span class="skill-icon">C</span> CSS</div>
+            <div class="skill-pct">85%</div>
+          </div>
+          <div class="skill-bar"><span></span></div>
+        </div>
+        <div class="glass skill-card" data-pct="80">
+          <div class="skill-top">
+            <div class="skill-name"><span class="skill-icon">JS</span> JavaScript</div>
+            <div class="skill-pct">80%</div>
+          </div>
+          <div class="skill-bar"><span></span></div>
+        </div>
+        <div class="glass skill-card" data-pct="75">
+          <div class="skill-top">
+            <div class="skill-name"><span class="skill-icon">B</span> Bootstrap</div>
+            <div class="skill-pct">75%</div>
+          </div>
+          <div class="skill-bar"><span></span></div>
+        </div>
+        <div class="glass skill-card" data-pct="82">
+          <div class="skill-top">
+            <div class="skill-name"><span class="skill-icon">RWD</span> Responsive Web Design</div>
+            <div class="skill-pct">82%</div>
+          </div>
+          <div class="skill-bar"><span></span></div>
+        </div>
+      </div>
+
+      <div class="skills-panel" id="panel-frameworks">
+        <div class="glass skill-card" data-pct="85">
+          <div class="skill-top">
+            <div class="skill-name"><span class="skill-icon">R</span> React.js</div>
+            <div class="skill-pct">85%</div>
+          </div>
+          <div class="skill-bar"><span></span></div>
+        </div>
+        <div class="glass skill-card" data-pct="78">
+          <div class="skill-top">
+            <div class="skill-name"><span class="skill-icon">RR</span> React Router</div>
+            <div class="skill-pct">78%</div>
+          </div>
+          <div class="skill-bar"><span></span></div>
+        </div>
+      </div>
+
+      <div class="skills-panel" id="panel-backend">
+        <div class="glass skill-card" data-pct="65">
+          <div class="skill-top">
+            <div class="skill-name"><span class="skill-icon">N</span> Node.js</div>
+            <div class="skill-pct">65%</div>
+          </div>
+          <div class="skill-bar"><span></span></div>
+        </div>
+        <div class="glass skill-card" data-pct="80">
+          <div class="skill-top">
+            <div class="skill-name"><span class="skill-icon">API</span> API Integration</div>
+            <div class="skill-pct">80%</div>
+          </div>
+          <div class="skill-bar"><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-head center reveal">
+        <div class="eyebrow">Experience</div>
+        <h2 class="section-title">Hands-on <em>journey</em></h2>
+        <p class="section-sub">Practical training and project-based experience building React applications.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="glass timeline-card">
+            <div class="timeline-date">OCT 2022 — APR 2023</div>
+            <h3 class="timeline-title">Full-Stack Web Development Training</h3>
+            <div class="timeline-place">Bengaluru</div>
+            <ul>
+              <li>Completed structured training covering front-end and full-stack development fundamentals.</li>
+              <li>Built a foundation in HTML, CSS, JavaScript, React.js and REST API integration.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="glass timeline-card">
+            <div class="timeline-date">PROJECT WORK</div>
+            <h3 class="timeline-title">React.js Application Development</h3>
+            <div class="timeline-place">Counter X &amp; Verify X</div>
+            <ul>
+              <li>Developed responsive, user-friendly web applications using React.js, React Router, REST APIs and LocalStorage.</li>
+              <li>Contributed to HR and candidate management modules — registration, form validation, dashboards and CRUD operations.</li>
+              <li>Built reusable, component-based architecture focused on maintainable and scalable front-end code.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head center reveal">
+        <div class="eyebrow">Projects</div>
+        <h2 class="section-title">Things I've <em>built</em></h2>
+        <p class="section-sub">A closer look at the applications I've developed with React.js.</p>
+      </div>
+
+      <div class="project-filter reveal">
+        <button class="tab-btn filter-btn active" data-filter="all">All</button>
+        <button class="tab-btn filter-btn" data-filter="demo">Demo</button>
+        <button class="tab-btn filter-btn" data-filter="realtime">Real-Time</button>
+      </div>
+
+      <div class="projects-grid">
+        <div class="glass project-card reveal" data-category="demo">
+          <div class="project-thumb">
+            <img src="images/project1.png" alt="Counter X project preview">
+            <span class="project-tag">DEMO PROJECT</span>
+          </div>
+          <div class="project-body">
+            <h3>Counter X</h3>
+            <p>A demo web application built to understand real-time project development workflows with React.js.</p>
+            <div class="project-stack">
+              <span>React.js</span><span>REST API</span><span>React Hooks</span>
+            </div>
+            <ul class="project-features">
+              <li>Integrated REST APIs to fetch and display dynamic data</li>
+              <li>Built reusable React components with Hooks-based state management</li>
+            </ul>
+            <div class="project-actions">
+              <a href="#" class="btn btn-ghost btn-small">Live Demo</a>
+              <a href="#" class="btn btn-ghost btn-small">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass project-card reveal" data-category="realtime">
+          <div class="project-thumb">
+            <img src="images/project2.png" alt="Verify X project preview">
+            <span class="project-tag">REAL-TIME PROJECT</span>
+          </div>
+          <div class="project-body">
+            <h3>Verify X</h3>
+            <p>A real-time employee verification portal built for HR teams and candidates.</p>
+            <div class="project-stack">
+              <span>React.js</span><span>React Router</span><span>LocalStorage</span>
+            </div>
+            <ul class="project-features">
+              <li>Candidate registration modules with form validation</li>
+              <li>HR dashboard to view, edit and manage verification records</li>
+              <li>CRUD operations using LocalStorage for data management</li>
+            </ul>
+            <div class="project-actions">
+              <a href="#" class="btn btn-ghost btn-small">Live Demo</a>
+              <a href="#" class="btn btn-ghost btn-small">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section id="education">
+    <div class="container">
+      <div class="section-head center reveal">
+        <div class="eyebrow">Education</div>
+        <h2 class="section-title">Academic <em>background</em></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="glass timeline-card">
+            <div class="timeline-date">AUG 2018 — JUL 2022</div>
+            <h3 class="timeline-title">Bachelor of Engineering</h3>
+            <div class="timeline-place">Adichunchanagiri Institute of Technology, Chikkamagaluru</div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="glass timeline-card">
+            <div class="timeline-date">JUN 2011 — MAR 2016</div>
+            <h3 class="timeline-title">Pre-University Course</h3>
+            <div class="timeline-place">Vidyakendra Alike Sathyasaivihar, Alike</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS ============ -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-head center reveal">
+        <div class="eyebrow">Certifications</div>
+        <h2 class="section-title">Credentials &amp; <em>training</em></h2>
+      </div>
+
+      <div class="cert-grid">
+        <div class="glass cert-card reveal">
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12z"/><path d="m9 15-1 6 4-2 4 2-1-6"/></svg>
+          </div>
+          <div>
+            <div class="cert-title">Certificate of Recognition</div>
+            <div class="cert-meta">Winner Design Solutions LLP</div>
+            <div class="cert-desc">Certification received from Winner Design Solutions LLP, as listed on record.</div>
+          </div>
+        </div>
+
+        <div class="glass cert-card reveal">
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <div>
+            <div class="cert-title">Full-Stack Web Development Training</div>
+            <div class="cert-meta">Oct 2022 – Apr 2023 · Bengaluru</div>
+            <div class="cert-desc">Structured training program covering full-stack fundamentals and React.js development.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ACHIEVEMENTS / HIGHLIGHTS ============ -->
+  <section id="highlights">
+    <div class="container">
+      <div class="section-head center reveal">
+        <div class="eyebrow">Highlights</div>
+        <h2 class="section-title">Quick <em>snapshot</em></h2>
+      </div>
+
+      <div class="achieve-grid">
+        <div class="glass achieve-card reveal">
+          <div class="achieve-num">2</div>
+          <div class="achieve-label">Projects Delivered</div>
+          <div class="achieve-desc">Counter X &amp; Verify X, built end-to-end with React.js</div>
+        </div>
+        <div class="glass achieve-card reveal">
+          <div class="achieve-num">9</div>
+          <div class="achieve-label">Core Skills</div>
+          <div class="achieve-desc">Across front-end, frameworks and API integration</div>
+        </div>
+        <div class="glass achieve-card reveal">
+          <div class="achieve-num">1</div>
+          <div class="achieve-label">Certification</div>
+          <div class="achieve-desc">Full-Stack Web Development Training, completed 2023</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESUME BANNER ============ -->
+  <section id="resume" style="padding-top:0;">
+    <div class="container">
+      <div class="glass resume-banner reveal">
+        <div>
+          <h3>Want the full picture?</h3>
+          <p>Download my complete resume for detailed education, project and skill information.</p>
+        </div>
+        <a href="assets/resume.pdf" download class="btn btn-primary js-resume-download">
+          Download Resume (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head center reveal">
+        <div class="eyebrow">Contact</div>
+        <h2 class="section-title">Let's <em>work together</em></h2>
+        <p class="section-sub">Have an opportunity or a project in mind? I'd love to hear about it.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="glass contact-item">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>
+            </div>
+            <div>
+              <div class="label">Email</div>
+              <div class="value">saidhanush2241@gmail.com</div>
+            </div>
+          </div>
+          <div class="glass contact-item">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="label">Phone</div>
+              <div class="value">+91 63625 69390</div>
+            </div>
+          </div>
+          <div class="glass contact-item">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="label">Location</div>
+              <div class="value">Bengaluru, India</div>
+            </div>
+          </div>
+          <div class="glass contact-item">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div>
+              <div class="label">LinkedIn</div>
+              <div class="value">sai-dhanush-ar-038656342</div>
+            </div>
+          </div>
+
+          <div class="map-placeholder">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Map preview placeholder — Bengaluru, India
+            </span>
+          </div>
+        </div>
+
+        <form id="contact-form" class="glass contact-form reveal-right" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="field-name">Name</label>
+              <input type="text" id="field-name" name="name" placeholder="Your name">
+              <span class="err-msg">Please enter your name.</span>
+            </div>
+            <div class="field">
+              <label for="field-email">Email</label>
+              <input type="email" id="field-email" name="email" placeholder="you@example.com">
+              <span class="err-msg">Enter a valid email address.</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="field-subject">Subject</label>
+            <input type="text" id="field-subject" name="subject" placeholder="What's this about?">
+          </div>
+          <div class="field">
+            <label for="field-message">Message</label>
+            <textarea id="field-message" name="message" rows="5" placeholder="Tell me about your project or opportunity..."></textarea>
+            <span class="err-msg">Please write a short message.</span>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <div id="form-status" class="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="logo">SD<span>.</span>AR</a>
+        <p>Front-end developer building responsive, component-driven web applications with React.js.</p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+        </div>
+        <div class="footer-col">
+          <h4>More</h4>
+          <a href="#education">Education</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+          <a href="assets/resume.pdf" download class="js-resume-download">Resume</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="mailto:saidhanush2241@gmail.com">Email</a>
+          <a href="tel:+916362569390">Phone</a>
+          <a href="https://linkedin.com/in/sai-dhanush-ar-038656342" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Sai Dhanush AR. All rights reserved.</p>
+      <span class="footer-thanks">Thanks for stopping by! 👋</span>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<div id="toast"></div>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="js/script.js"></script>
+</body>
+</html>
